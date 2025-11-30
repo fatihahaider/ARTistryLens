@@ -1,0 +1,48 @@
+- !<AssetImportMetadata/bad60ed1-6243-476c-9d3e-a38d65c6358c>
+  ImportedAssetIds:
+    JavaScriptAsset: !<reference> 50dc82ac-9824-4639-94f0-bad850f47e84
+  ImporterName: JavaScriptAssetImporter
+  PrimaryAsset: !<reference> 50dc82ac-9824-4639-94f0-bad850f47e84
+  PackageType: NotAPackage
+  PackagePolicy: CannotBeUnpacked
+  ExtraData:
+    {}
+  AssetDataMap:
+    JavaScriptAsset: !<own> 76a2ed19-65cc-4cbc-bba5-5c7f8f0b93b9
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<ScriptAssetData/76a2ed19-65cc-4cbc-bba5-5c7f8f0b93b9>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  ComponentUid: 39587895-caf4-432d-966a-40ce2e47b4e1
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  CurrentVisibility: Editable
+  MaxVisibility: Editable
+  ScriptInputsHidden:
+    autoCollectFromParent: false
+    grabDistance: false
+    grabObjects: false
+    handLeftObject: false
+    handRightObject: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  DefaultScriptInputs:
+    - handLeftObject: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      handRightObject: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      grabObjects: !<reference.SceneObject[]>
+        []
+      autoCollectFromParent: true
+      grabDistance: !<float> 5.000000
+  ScriptTypes:
+    -
+      {}

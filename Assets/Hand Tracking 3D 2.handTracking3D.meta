@@ -1,0 +1,16 @@
+- !<AssetImportMetadata/fdb32265-5ce3-4053-a2d2-279f05731b18>
+  ImportedAssetIds:
+    HandTracking3DAsset: !<reference> 14d0bd0f-e97d-4bc5-b3b0-746114ae891c
+  ImporterName: HandTracking3DAssetImporter
+  PrimaryAsset: !<reference> 14d0bd0f-e97d-4bc5-b3b0-746114ae891c
+  PackageType: NotAPackage
+  PackagePolicy: CannotBeUnpacked
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000

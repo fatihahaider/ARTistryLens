@@ -1,0 +1,41 @@
+- !<AssetImportMetadata/35051a6b-8696-4859-84ee-a0988af60d88>
+  ImportedAssetIds:
+    JavaScriptAsset: !<reference> d1969376-a353-4653-85af-14bfe634fc0f
+  ImporterName: JavaScriptAssetImporter
+  PrimaryAsset: !<reference> d1969376-a353-4653-85af-14bfe634fc0f
+  PackageType: NotAPackage
+  PackagePolicy: CannotBeUnpacked
+  ExtraData:
+    {}
+  AssetDataMap:
+    JavaScriptAsset: !<own> 1b368271-43b8-49c1-ad6a-e76d0308ba16
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<ScriptAssetData/1b368271-43b8-49c1-ad6a-e76d0308ba16>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  ComponentUid: d0119db6-ff21-45e0-a8e5-e9ecd46dfd2c
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  CurrentVisibility: Editable
+  MaxVisibility: Editable
+  ScriptInputsHidden:
+    spawnPoint: false
+    spherePrefab: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  DefaultScriptInputs:
+    - spherePrefab: !<reference.ObjectPrefab> 00000000-0000-0000-0000-000000000000
+      spawnPoint: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}

@@ -1,0 +1,45 @@
+- !<AssetImportMetadata/53d4b6c4-368b-3421-8b0f-9887375de9ac>
+  ImportedAssetIds:
+    JavaScriptAsset: !<reference> 7d734248-a4b1-463f-9c70-16029890ed54
+  ImporterName: JavaScriptAssetImporter
+  PrimaryAsset: !<reference> 7d734248-a4b1-463f-9c70-16029890ed54
+  PackageType: NotAPackage
+  PackagePolicy: CannotBeUnpacked
+  ExtraData:
+    AssetLibraryId: 5ZvuYw0AIuW5z5nKZfDYlx
+  AssetDataMap:
+    JavaScriptAsset: !<own> 7fdae7e6-2433-492e-9af1-5266f88c420a
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<ScriptAssetData/7fdae7e6-2433-492e-9af1-5266f88c420a>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 1
+  VersionMinor: 0
+  VersionPatch: 0
+  ComponentUid: 4e1eafea-e92b-4130-8530-d51af59d3a7a
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  CurrentVisibility: Editable
+  MaxVisibility: Editable
+  ScriptInputsHidden:
+    animationTime: false
+    background: false
+    circle: false
+    direction: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  DefaultScriptInputs:
+    - direction: 0
+      background: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      circle: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      animationTime: !<float> 1.000000
+  ScriptTypes:
+    -
+      {}

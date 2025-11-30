@@ -1,0 +1,123 @@
+- !<AssetImportMetadata/d6918be8-7d51-4d20-b153-556c1a01dda0>
+  ImportedAssetIds:
+    ObjectPrefab: !<reference> 6211a6be-04d5-4a3b-94c2-66b15c90a780
+  ImporterName: ObjectPrefabImporter
+  PrimaryAsset: !<reference> 6211a6be-04d5-4a3b-94c2-66b15c90a780
+  PackageType: NotAPackage
+  PackagePolicy: CannotBeUnpacked
+  ExtraData:
+    {}
+  AssetDataMap:
+    ObjectPrefab: !<own> db4b468d-4a9a-4808-8b77-45a070dc1312
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<ObjectPrefab/2f81e2a4-1a51-4596-a99b-6e4232065fdf>
+  PackagePath: ""
+  objects:
+    - !<own> 6f1e32c0-5607-4dbf-883b-872a51d3d64a
+  LazyLoading: false
+  RetainAssets: true
+- !<SceneObject/6f1e32c0-5607-4dbf-883b-872a51d3d64a>
+  PrefabRemaps:
+    []
+  Name: TestingCubeObject
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> d72fea6f-0970-4732-a56a-8524c7cd2115
+  Components:
+    - !<own> 82039d47-0399-4b60-a2ed-fc4c87cdaff1
+    - !<own> 95f3c48e-12df-42ea-9956-ae1e11afc755
+- !<BodyComponent/82039d47-0399-4b60-a2ed-fc4c87cdaff1>
+  PrefabRemaps:
+    []
+  Name: Physics Body
+  Enabled: true
+  Shape: !<Box>
+    FitVisual: true
+    Size: {x: 15.000000, y: 15.000000, z: 15.000000}
+  Matter: !<reference> 00000000-0000-0000-0000-000000000000
+  Filter: !<reference> 00000000-0000-0000-0000-000000000000
+  OverlapFilter: !<reference> 00000000-0000-0000-0000-000000000000
+  WorldSettings: !<reference> 00000000-0000-0000-0000-000000000000
+  EnableSmoothing: false
+  PositionTension: 30.000000
+  RotationTension: 30.000000
+  ForceCompound: false
+  Intangible: false
+  ShowCollider: false
+  Dynamic: true
+  BodySetting: Density
+  BodySettingValue: 1.000000
+  Damping: 0.000000
+  AngularDamping: 0.000000
+- !<ColliderComponent/95f3c48e-12df-42ea-9956-ae1e11afc755>
+  PrefabRemaps:
+    []
+  Name: Physics Collider
+  Enabled: true
+  Shape: !<Box>
+    FitVisual: true
+    Size: {x: 15.000000, y: 15.000000, z: 15.000000}
+  Matter: !<reference> 00000000-0000-0000-0000-000000000000
+  Filter: !<reference> 00000000-0000-0000-0000-000000000000
+  OverlapFilter: !<reference> 00000000-0000-0000-0000-000000000000
+  WorldSettings: !<reference> 00000000-0000-0000-0000-000000000000
+  EnableSmoothing: false
+  PositionTension: 30.000000
+  RotationTension: 30.000000
+  ForceCompound: false
+  Intangible: false
+  ShowCollider: false
+- !<RenderMeshVisual/a50c02e2-b79a-4b4d-a7f1-6416001e0362>
+  PrefabRemaps:
+    []
+  Name: Render Mesh Visual
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> ec211d5b-8086-4d5c-846a-32c0b8482070
+  Mesh: !<reference> 2e5e428e-9a20-4c3f-ad4a-4451f07df611
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/d72fea6f-0970-4732-a56a-8524c7cd2115>
+  PrefabRemaps:
+    []
+  Name: Mesh using terrazo
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 10.000000, y: 10.000000, z: 10.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> a50c02e2-b79a-4b4d-a7f1-6416001e0362
+- !<ObjectPrefabAssetData/db4b468d-4a9a-4808-8b77-45a070dc1312>
+  SourceRemaps:
+    - 03938f86-df62-46d0-bf3f-9c978df935a0: a50c02e2-b79a-4b4d-a7f1-6416001e0362
+    - 3dca0bfe-00b1-4d23-86b5-c17b55652606: d72fea6f-0970-4732-a56a-8524c7cd2115
+    - 6211a6be-04d5-4a3b-94c2-66b15c90a780: 2f81e2a4-1a51-4596-a99b-6e4232065fdf
+    - a68da744-d949-4231-926f-aaa93245ba4e: 95f3c48e-12df-42ea-9956-ae1e11afc755
+    - c98b4b53-f979-4b88-a919-81422393ed9f: 82039d47-0399-4b60-a2ed-fc4c87cdaff1
+    - f5c735c9-2e54-4578-b15f-9101d81db86c: 6f1e32c0-5607-4dbf-883b-872a51d3d64a
+  SourceState: !<own> 2f81e2a4-1a51-4596-a99b-6e4232065fdf

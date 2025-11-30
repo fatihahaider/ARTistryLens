@@ -1,0 +1,39 @@
+- !<AssetImportMetadata/2bd3cbd3-a3fb-4b00-88c4-0ad0f09e17fb>
+  ImportedAssetIds:
+    JavaScriptAsset: !<reference> ea45ddd7-d709-4ae0-a564-61c966d47911
+  ImporterName: JavaScriptAssetImporter
+  PrimaryAsset: !<reference> ea45ddd7-d709-4ae0-a564-61c966d47911
+  PackageType: NotAPackage
+  PackagePolicy: CannotBeUnpacked
+  ExtraData:
+    {}
+  AssetDataMap:
+    JavaScriptAsset: !<own> b8717fd8-2aec-4398-a6a7-c1b6d6ca7de4
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<ScriptAssetData/b8717fd8-2aec-4398-a6a7-c1b6d6ca7de4>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  ComponentUid: 48e5530f-0890-40ad-a988-de1e88301b28
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  CurrentVisibility: Editable
+  MaxVisibility: Editable
+  ScriptInputsHidden:
+    trashCanCollider: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  DefaultScriptInputs:
+    - trashCanCollider: !<reference.Physics.ColliderComponent> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}

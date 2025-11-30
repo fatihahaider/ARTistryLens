@@ -1,0 +1,34 @@
+- !<NativePackageDescriptor/715ce051-098d-46f0-a889-2792d07e6e09>
+  PackagePath: ""
+  StudioVersion:
+    major: 5
+    minor: 12
+    patch: 0
+    build: 25072306
+    type: Unset
+    buildFlavor: ""
+    timestamp: 0
+    commit: ""
+  Description: "Hand Slider UI Use your hand to control a slider, close and open your hand to enable the slider, close again to disable it. You can use it to change a post effect alpha or you can use the global values in your own script. Learn more here"
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  VersionMajor: 1
+  VersionMinor: 0
+  VersionPatch: 0
+  UpdateCheckpoint: 68
+  ExportUid: 36a63d06-f297-4b53-84ea-97a5c110ad46
+  ComponentUid: 20bcba0a-8f80-4033-a3a8-1b66ffa1a1b3
+  CurrentVisibility: Editable
+  MaxVisibility: Editable
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  Instantiable: !<reference> 00000000-0000-0000-0000-000000000000
+  AssetLibraryDependencyStructure: !<AssetLibraryDependencyStructure>
+    Name: ""
+    AssetId: ""
+    Hash: ""
+    Version:
+      major: 0
+      minor: 0
+      patch: 0
+      build: 0

@@ -1,0 +1,39 @@
+- !<AssetImportMetadata/e280084e-1465-42b0-b643-5c0365d47881>
+  ImportedAssetIds:
+    JavaScriptAsset: !<reference> fa6a755b-513e-4420-bc8f-e54ba3a3f5f1
+  ImporterName: JavaScriptAssetImporter
+  PrimaryAsset: !<reference> fa6a755b-513e-4420-bc8f-e54ba3a3f5f1
+  PackageType: NotAPackage
+  PackagePolicy: CannotBeUnpacked
+  ExtraData:
+    {}
+  AssetDataMap:
+    JavaScriptAsset: !<own> 4f4fd7b4-f8ee-4c83-8c11-92a9adf02702
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<ScriptAssetData/4f4fd7b4-f8ee-4c83-8c11-92a9adf02702>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  ComponentUid: c26ed7a2-caa7-4faa-8bab-642c5532ec90
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  CurrentVisibility: Editable
+  MaxVisibility: Editable
+  ScriptInputsHidden:
+    targetObject: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  DefaultScriptInputs:
+    - targetObject: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}

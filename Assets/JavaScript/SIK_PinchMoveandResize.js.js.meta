@@ -1,0 +1,49 @@
+- !<AssetImportMetadata/239ea3b9-4cb0-49c1-bc81-4d24e2120ae4>
+  ImportedAssetIds:
+    JavaScriptAsset: !<reference> 02ae2f95-8f44-48bb-bf71-e0d410e97894
+  ImporterName: JavaScriptAssetImporter
+  PrimaryAsset: !<reference> 02ae2f95-8f44-48bb-bf71-e0d410e97894
+  PackageType: NotAPackage
+  PackagePolicy: CannotBeUnpacked
+  ExtraData:
+    {}
+  AssetDataMap:
+    JavaScriptAsset: !<own> ac3aee2c-3ca0-45b1-87f0-5f129398fb59
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<ScriptAssetData/ac3aee2c-3ca0-45b1-87f0-5f129398fb59>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  ComponentUid: 41a2ed04-e045-41f8-94ad-756678a09948
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  CurrentVisibility: Editable
+  MaxVisibility: Editable
+  ScriptInputsHidden:
+    allowRotate: false
+    followSmoothing: false
+    grabRadiusCm: false
+    keepOffset: false
+    maxScale: false
+    minScale: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  DefaultScriptInputs:
+    - grabRadiusCm: !<float> 8.000000
+      followSmoothing: 0.180000
+      keepOffset: true
+      minScale: !<float> 5.000000
+      maxScale: !<float> 80.000000
+      allowRotate: false
+  ScriptTypes:
+    -
+      {}

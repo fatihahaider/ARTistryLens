@@ -1,0 +1,20 @@
+- !<AssetImportMetadata/656b5024-abec-c71e-4362-b47be0fad9ac>
+  ImportedAssetIds:
+    ObjectPrefab: !<reference> d6b9ce71-b4ae-4827-8134-77b317b35bc8
+  ImporterName: ObjectPrefabImporter
+  PrimaryAsset: !<reference> d6b9ce71-b4ae-4827-8134-77b317b35bc8
+  PackageType: NotAPackage
+  PackagePolicy: CannotBeUnpacked
+  ExtraData:
+    {}
+  AssetDataMap:
+    ObjectPrefab: !<own> 390f6d58-c4f7-4bf1-b48a-559cedc7cfca
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<ObjectPrefabAssetData/390f6d58-c4f7-4bf1-b48a-559cedc7cfca>
+  SourceRemaps:
+    []
+  SourceState: !<own> 00000000-0000-0000-0000-000000000000

@@ -1,0 +1,120 @@
+- !<AssetImportMetadata/d95890c8-f070-4379-be0c-4ce79fe438d0>
+  ImportedAssetIds:
+    ObjectPrefab: !<reference> 16575808-9b3b-4a59-bce9-976d2d6a0969
+  ImporterName: ObjectPrefabImporter
+  PrimaryAsset: !<reference> 16575808-9b3b-4a59-bce9-976d2d6a0969
+  PackageType: NotAPackage
+  PackagePolicy: CannotBeUnpacked
+  ExtraData:
+    {}
+  AssetDataMap:
+    ObjectPrefab: !<own> e30d42bb-aceb-4674-879b-4d9eebe26bbb
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<ScriptComponent/1b9fe4bd-b7f1-43c9-9d0d-886c57483359>
+  PrefabRemaps:
+    []
+  Name: Interactable
+  Enabled: true
+  ScriptAsset: !<reference> 652e631a-22d0-4941-9f74-2943df59f34c
+  ScriptInputsDefault:
+    targetingMode: true
+    enableInstantDrag: true
+    isScrollable: true
+    allowMultipleInteractors: true
+    enablePokeDirectionality: true
+    acceptableXDirections: true
+    acceptableYDirections: true
+    acceptableZDirections: true
+    useFilteredPinch: true
+    isSynced: true
+    acceptableSyncInteractionTypes: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      targetingMode: !<float> 3.000000
+      enableInstantDrag: false
+      isScrollable: false
+      allowMultipleInteractors: true
+      enablePokeDirectionality: false
+      acceptableXDirections: !<float> 0.000000
+      acceptableYDirections: !<float> 0.000000
+      acceptableZDirections: !<float> 1.000000
+      useFilteredPinch: false
+      isSynced: false
+      acceptableSyncInteractionTypes: !<float> 7.000000
+  ScriptTypes:
+    "":
+      {}
+- !<ObjectPrefab/57b39aab-ab0f-4ee1-b8e1-62e9b5205eba>
+  PackagePath: ""
+  objects:
+    - !<own> 7ae5831f-c4be-4ed5-af43-e0a3ea5a9d3c
+  LazyLoading: false
+  RetainAssets: true
+- !<SceneObject/7ae5831f-c4be-4ed5-af43-e0a3ea5a9d3c>
+  PrefabRemaps:
+    []
+  Name: PinchButton
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: -40.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 2.000000, y: 2.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 8d8dc269-b85e-44a5-a869-d088da8f1b44
+    - !<own> d7b09988-1942-42ef-9b10-56de8ec8b1f8
+    - !<own> 1b9fe4bd-b7f1-43c9-9d0d-886c57483359
+- !<ScriptComponent/8d8dc269-b85e-44a5-a869-d088da8f1b44>
+  PrefabRemaps:
+    []
+  Name: PinchButton
+  Enabled: true
+  ScriptAsset: !<reference> a54c5722-d3fb-4aa5-97ff-f7425978bc59
+  ScriptInputsDefault:
+    editEventCallbacks: true
+    customFunctionForOnButtonPinched: true
+    onButtonPinchedFunctionNames: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      editEventCallbacks: false
+      customFunctionForOnButtonPinched: !<reference.ScriptComponent> 00000000-0000-0000-0000-000000000000
+      onButtonPinchedFunctionNames: !<string[]>
+        []
+  ScriptTypes:
+    "":
+      {}
+- !<ScriptComponent/d7b09988-1942-42ef-9b10-56de8ec8b1f8>
+  PrefabRemaps:
+    []
+  Name: A.) BUTTONTEST.js
+  Enabled: true
+  ScriptAsset: !<reference> bd917ea5-4aa4-411e-a94f-64b4868ed2ac
+  ScriptInputsDefault:
+    {}
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      {}
+  ScriptTypes:
+    "":
+      {}
+- !<ObjectPrefabAssetData/e30d42bb-aceb-4674-879b-4d9eebe26bbb>
+  SourceRemaps:
+    - 16575808-9b3b-4a59-bce9-976d2d6a0969: 57b39aab-ab0f-4ee1-b8e1-62e9b5205eba
+    - 3c8ecd45-8a07-417e-84a4-307489cfcaac: 1b9fe4bd-b7f1-43c9-9d0d-886c57483359
+    - 5288dc7b-3d77-4623-a93c-3ae2731196c9: d7b09988-1942-42ef-9b10-56de8ec8b1f8
+    - 9611ce6b-3b82-4790-8625-feac9724defc: 7ae5831f-c4be-4ed5-af43-e0a3ea5a9d3c
+    - e6e3e4dd-c72d-46cd-b828-a8c477a9b919: 8d8dc269-b85e-44a5-a869-d088da8f1b44
+  SourceState: !<own> 57b39aab-ab0f-4ee1-b8e1-62e9b5205eba

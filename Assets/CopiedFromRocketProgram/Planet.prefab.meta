@@ -1,0 +1,268 @@
+- !<AssetImportMetadata/97f69ebc-eba9-4afe-aa00-6b2b3a8c2f8f>
+  ImportedAssetIds:
+    ObjectPrefab: !<reference> 02d2f545-e309-4472-b0f1-a020f38ed438
+  ImporterName: ObjectPrefabImporter
+  PrimaryAsset: !<reference> 02d2f545-e309-4472-b0f1-a020f38ed438
+  PackageType: NotAPackage
+  PackagePolicy: CannotBeUnpacked
+  ExtraData:
+    {}
+  AssetDataMap:
+    ObjectPrefab: !<own> de7f952a-1c97-4981-afd9-1a029dabf1c1
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/0ee983d7-90ce-46e6-b81d-a48a3095f8b1>
+  PrefabRemaps:
+    []
+  Name: Planet
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 65.821396, y: 27.248711, z: 25.771273}
+    Scale: {x: 0.222222, y: 0.222222, z: 0.222222}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 6738150d-4330-4fa9-aa3e-aae46759c301
+    - !<own> 99c93fbd-c2e4-4d17-9798-046c35eb6aae
+- !<ColliderComponent/2e5bef0e-7083-4cb3-89ca-1217b6ae72b3>
+  PrefabRemaps:
+    []
+  Name: Physics Collider
+  Enabled: true
+  Shape: !<Cylinder>
+    Axis: Z
+    Length: 1.900000
+    Radius: 2.100000
+  Matter: !<reference> 00000000-0000-0000-0000-000000000000
+  Filter: !<reference> 00000000-0000-0000-0000-000000000000
+  OverlapFilter: !<reference> 00000000-0000-0000-0000-000000000000
+  WorldSettings: !<reference> 00000000-0000-0000-0000-000000000000
+  EnableSmoothing: false
+  PositionTension: 30.000000
+  RotationTension: 30.000000
+  ForceCompound: false
+  Intangible: false
+  ShowCollider: false
+- !<SceneObject/3b25fa8f-ef84-49f6-a252-105d9dbbe358>
+  PrefabRemaps:
+    []
+  Name: Planet
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 25.000000, y: 17.000000, z: -100.000000}
+    Rotation: {x: -41.182346, y: -19.682274, z: 2.537930}
+    Scale: {x: 5.000000, y: 5.000000, z: 5.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 0ee983d7-90ce-46e6-b81d-a48a3095f8b1
+  Components:
+    - !<own> 2e5bef0e-7083-4cb3-89ca-1217b6ae72b3
+    - !<own> f13a0c9c-4ebb-41bd-a9da-4e7623b67438
+    - !<own> 97b2ba8e-1b1a-40f2-bd7a-f2eef1bd9477
+    - !<own> 84bf7a43-375f-4884-b355-3e80dc2fbb75
+    - !<own> 3eed2a72-c241-49a0-be7a-8ef7e7a812c3
+- !<ScriptComponent/3eed2a72-c241-49a0-be7a-8ef7e7a812c3>
+  PrefabRemaps:
+    []
+  Name: InteractableAudioFeedback
+  Enabled: true
+  ScriptAsset: !<reference> 1ad7da86-2c32-418c-bdf1-b7150c07c912
+  ScriptInputsDefault:
+    _hoverAudioTrack: true
+    _playAudioOnTriggerStart: true
+    _triggerStartAudioTrack: true
+    _playAudioOnTriggerEnd: true
+    _triggerEndAudioTrack: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      _playAudioOnHover: true
+      _hoverAudioTrack: !<reference.AudioTrackAsset> 97bf97ae-b2da-47d7-bde6-003f597fe888
+      _playAudioOnTriggerStart: true
+      _triggerStartAudioTrack: !<reference.AudioTrackAsset> edad7d53-55da-40b1-9025-fad0e7207862
+      _playAudioOnTriggerEnd: true
+      _triggerEndAudioTrack: !<reference.AudioTrackAsset> 82028831-1631-4d7b-b548-ff6be4e0a2ba
+  ScriptTypes:
+    "":
+      {}
+- !<RenderMeshVisual/6738150d-4330-4fa9-aa3e-aae46759c301>
+  PrefabRemaps:
+    []
+  Name: component_0
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> d44061c5-5283-4be5-8967-10f911bf047c
+  Mesh: !<reference> 936335df-322b-4ee6-ba4c-712957d9360b
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<ScriptComponent/84bf7a43-375f-4884-b355-3e80dc2fbb75>
+  PrefabRemaps:
+    []
+  Name: InteractableOutlineFeedback
+  Enabled: true
+  ScriptAsset: !<reference> 657cbbe5-2a9c-4889-93fb-fd72ba8a1d52
+  ScriptInputsDefault:
+    hoveringColor: true
+    activatingColor: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      targetOutlineMaterial: !<reference.Material> fefa0256-03d4-444c-b107-8880ccd2ad8f
+      hoveringColor: !<Vec4> {x: 1.000000, y: 1.000000, z: 0.040000, w: 1.000000}
+      activatingColor: !<Vec4> {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+      outlineWeight: 0.075000
+      meshVisuals: !<reference.RenderMeshVisual[]>
+        - !<reference> 6738150d-4330-4fa9-aa3e-aae46759c301
+        - !<reference> 99c93fbd-c2e4-4d17-9798-046c35eb6aae
+  ScriptTypes:
+    "":
+      {}
+- !<ObjectPrefab/94a37be9-a939-4f72-82ee-ce2dd9c3da3a>
+  PackagePath: ""
+  objects:
+    - !<own> 3b25fa8f-ef84-49f6-a252-105d9dbbe358
+  LazyLoading: false
+  RetainAssets: true
+- !<ScriptComponent/97b2ba8e-1b1a-40f2-bd7a-f2eef1bd9477>
+  PrefabRemaps:
+    []
+  Name: InteractableManipulation
+  Enabled: true
+  ScriptAsset: !<reference> 664b556b-1946-4c2c-866a-e675b4e86006
+  ScriptInputsDefault:
+    minimumScaleFactor: true
+    maximumScaleFactor: true
+    enableTranslation: true
+    enableRotation: true
+    enableScale: true
+    enableStretchZ: true
+    showStretchZProperties: true
+    zStretchFactorMin: true
+    zStretchFactorMax: true
+    useFilter: true
+    showFilterProperties: true
+    minCutoff: true
+    beta: true
+    dcutoff: true
+    showTranslationProperties: true
+    _enableXTranslation: true
+    _enableYTranslation: true
+    _enableZTranslation: true
+    showRotationProperties: true
+    _rotationAxis: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      manipulateRootSceneObject: !<reference.SceneObject> 3b25fa8f-ef84-49f6-a252-105d9dbbe358
+      minimumScaleFactor: 0.250000
+      maximumScaleFactor: !<float> 20.000000
+      enableTranslation: true
+      enableRotation: true
+      enableScale: true
+      enableStretchZ: true
+      showStretchZProperties: false
+      zStretchFactorMin: !<float> 1.000000
+      zStretchFactorMax: !<float> 12.000000
+      useFilter: true
+      showFilterProperties: false
+      minCutoff: !<float> 2.000000
+      beta: 0.015000
+      dcutoff: !<float> 1.000000
+      showTranslationProperties: false
+      _enableXTranslation: true
+      _enableYTranslation: true
+      _enableZTranslation: true
+      showRotationProperties: false
+      _rotationAxis: All
+  ScriptTypes:
+    "":
+      {}
+- !<RenderMeshVisual/99c93fbd-c2e4-4d17-9798-046c35eb6aae>
+  PrefabRemaps:
+    []
+  Name: component_0
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 18fc6fa2-6c6f-4cae-99b2-97cc122ef5c5
+  Mesh: !<reference> e509d358-0da3-4277-8810-8d1b1b733f46
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<ObjectPrefabAssetData/de7f952a-1c97-4981-afd9-1a029dabf1c1>
+  SourceRemaps:
+    - 02d2f545-e309-4472-b0f1-a020f38ed438: 94a37be9-a939-4f72-82ee-ce2dd9c3da3a
+    - 06bcfb53-ff7d-4212-a649-f7256cf79318: 99c93fbd-c2e4-4d17-9798-046c35eb6aae
+    - 3df53193-6110-48be-b462-16c33a36d31e: f13a0c9c-4ebb-41bd-a9da-4e7623b67438
+    - 53a00396-162d-4c3a-a052-59f658827c4d: 2e5bef0e-7083-4cb3-89ca-1217b6ae72b3
+    - 5eb601b2-d501-4f2d-af3a-0e40dd4c3aea: 3b25fa8f-ef84-49f6-a252-105d9dbbe358
+    - 744dd281-4728-4067-920b-e7d9b0efca01: 3eed2a72-c241-49a0-be7a-8ef7e7a812c3
+    - 95ed04ca-4440-4792-8c5a-bcd1b96750eb: 84bf7a43-375f-4884-b355-3e80dc2fbb75
+    - af7167f2-d270-4bed-ab75-4fecba9b54eb: 6738150d-4330-4fa9-aa3e-aae46759c301
+    - b8edb8b3-9d44-4b10-bd8a-92f19120eb9d: 0ee983d7-90ce-46e6-b81d-a48a3095f8b1
+    - e2ef1131-b95f-4526-959a-6990d4943ce8: 97b2ba8e-1b1a-40f2-bd7a-f2eef1bd9477
+  SourceState: !<own> 94a37be9-a939-4f72-82ee-ce2dd9c3da3a
+- !<ScriptComponent/f13a0c9c-4ebb-41bd-a9da-4e7623b67438>
+  PrefabRemaps:
+    []
+  Name: Interactable
+  Enabled: true
+  ScriptAsset: !<reference> 652e631a-22d0-4941-9f74-2943df59f34c
+  ScriptInputsDefault:
+    targetingMode: true
+    enableInstantDrag: true
+    isScrollable: true
+    allowMultipleInteractors: true
+    enablePokeDirectionality: true
+    acceptableXDirections: true
+    acceptableYDirections: true
+    acceptableZDirections: true
+    useFilteredPinch: true
+    isSynced: true
+    acceptableSyncInteractionTypes: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      targetingMode: !<float> 3.000000
+      enableInstantDrag: false
+      isScrollable: false
+      allowMultipleInteractors: true
+      enablePokeDirectionality: false
+      acceptableXDirections: !<float> 0.000000
+      acceptableYDirections: !<float> 0.000000
+      acceptableZDirections: !<float> 1.000000
+      useFilteredPinch: false
+      isSynced: false
+      acceptableSyncInteractionTypes: !<float> 7.000000
+  ScriptTypes:
+    "":
+      {}

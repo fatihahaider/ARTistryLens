@@ -1,0 +1,156 @@
+- !<AssetImportMetadata/a4d954af-bdfc-4b30-a25f-793073ede16a>
+  ImportedAssetIds:
+    .hidden/Mat: !<reference> 3aaaaaad-5eb1-4117-b591-a50554ca4bd7
+    09c1609493715f83: !<reference> 4cf1fedd-12d8-4627-96a4-2495b6647361
+    4a3e924fad0e2f27: !<reference> 8d599715-3ba7-4171-97a4-1053ac223654
+    65fb5d3a920a68a0: !<reference> 337a2c1f-3681-45b4-b4f6-5eef8f360f12
+    66780cf3a4dcb2b8: !<reference> 5a5c8d7b-85cb-400b-a776-575f9680d9af
+    682bcc5baea0edfa: !<reference> aad9061f-67e6-4d87-95a4-ff993977e80a
+    Materials/Mat: !<reference> 670b291c-9cd5-4b57-b7a5-9a804721f6ad
+    Materials/Mat|Mat|GraphPassInfo: !<reference> 794ec5a2-dbb4-45af-99cc-3aacd982189d
+    Meshes/Garbage_Bin_1: !<reference> a4723652-bf8c-467e-be5a-30a26b3c5f14
+    Scene: !<reference> 2a3b5722-bc2c-43b2-8ff2-c72c68bfac56
+    Textures/517 Garbage Bin: !<reference> 5b40564e-208d-42fc-a9b8-48867f038810
+    a1e770dd61e4adfd: !<reference> 255876e6-de72-4c63-b73b-75de619fd46a
+  ImporterName: GltfImporter
+  PrimaryAsset: !<reference> 2a3b5722-bc2c-43b2-8ff2-c72c68bfac56
+  PackageType: LegacyPackage
+  PackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> ff465f3f-49a9-46a7-875c-2fa4018841d9
+  DependentFiles:
+    []
+  ImporterSettings: !<GltfImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBased
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangents: true
+    ImportMorphTargetAnimation: true
+    ConvertMetersToCentimeters: true
+    RegenerateTangents: false
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<SingleCompressionSettings>
+        CompressorName: None
+        CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+      Performance Compression: !<SingleCompressionSettings>
+        CompressorName: Performance
+        CompressionSettings: !<TextureCompressionMipmapSettings>
+          Level: Medium
+          Mipmap: false
+    ExtensionMappings:
+      mesh: None Compression
+      png: Performance Compression
+    Overrides:
+      {}
+- !<SceneObject/0c251803-9844-4eb4-86bb-6f67f4e9326b>
+  PrefabRemaps:
+    []
+  Name: Garbage_Bin
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 4e865267-6afd-44f2-8503-a7cad9f0d1f0
+- !<SceneObject/25549518-74e0-414b-af32-2afe88567da5>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 91986322-ae0d-4f37-96fa-6548c91ddda8
+  Components:
+    []
+- !<RenderMeshVisual/4e865267-6afd-44f2-8503-a7cad9f0d1f0>
+  PrefabRemaps:
+    []
+  Name: Garbage_Bin_1
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 670b291c-9cd5-4b57-b7a5-9a804721f6ad
+  Mesh: !<reference> a4723652-bf8c-467e-be5a-30a26b3c5f14
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/91986322-ae0d-4f37-96fa-6548c91ddda8>
+  PrefabRemaps:
+    []
+  Name: Scene0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 0c251803-9844-4eb4-86bb-6f67f4e9326b
+  Components:
+    - !<own> e8670794-71fb-40e0-934d-06ac1acf72c1
+- !<SceneObject/b1ed3cd3-90ac-473c-932a-cb6378db8063>
+  PrefabRemaps:
+    []
+  Name: Trashcan
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 25549518-74e0-414b-af32-2afe88567da5
+  Components:
+    []
+- !<ObjectPrefab/c86b0a35-3111-4875-9d38-92025054b677>
+  PackagePath: ""
+  objects:
+    - !<own> b1ed3cd3-90ac-473c-932a-cb6378db8063
+  LazyLoading: false
+  RetainAssets: true
+- !<AnimationPlayer/e8670794-71fb-40e0-934d-06ac1acf72c1>
+  PrefabRemaps:
+    []
+  Name: component_1
+  Enabled: true
+  Autoplay: true
+  ClipRangeType: Frames
+  AnimationClips:
+    []
+- !<ObjectPrefabAssetData/ff465f3f-49a9-46a7-875c-2fa4018841d9>
+  SourceRemaps:
+    - 255876e6-de72-4c63-b73b-75de619fd46a: e8670794-71fb-40e0-934d-06ac1acf72c1
+    - 2a3b5722-bc2c-43b2-8ff2-c72c68bfac56: c86b0a35-3111-4875-9d38-92025054b677
+    - 337a2c1f-3681-45b4-b4f6-5eef8f360f12: 0c251803-9844-4eb4-86bb-6f67f4e9326b
+    - 4cf1fedd-12d8-4627-96a4-2495b6647361: 91986322-ae0d-4f37-96fa-6548c91ddda8
+    - 5a5c8d7b-85cb-400b-a776-575f9680d9af: b1ed3cd3-90ac-473c-932a-cb6378db8063
+    - 8d599715-3ba7-4171-97a4-1053ac223654: 25549518-74e0-414b-af32-2afe88567da5
+    - aad9061f-67e6-4d87-95a4-ff993977e80a: 4e865267-6afd-44f2-8503-a7cad9f0d1f0
+  SourceState: !<own> c86b0a35-3111-4875-9d38-92025054b677

@@ -1,0 +1,63 @@
+ExternalSources:
+  type: "std::map<Es::Uuid, Es::Path>"
+  value:
+    - 14b4c693-3082-421a-a45b-471f19e64d39: /Users/fatihahaider/Downloads/graysquare/graycircle.png
+    - 182321c4-59e6-4851-9281-02277082f6f1: /Users/fatihahaider/Downloads/artistryhomescreen.jpg
+    - 18a02470-e3fc-419d-99c2-e5847a0a99d3: /Applications/Lens Studio.app/Contents/JsPlugins/PresetsRegistry/Assets/UnlitMaterial/Resources/unlit.ss_graph
+    - 1e93a54c-fe81-4014-a43c-3111bfb68519: /Applications/Lens Studio.app/Contents/JsPlugins/PresetsRegistry/Assets/Script/Resources/Untitled JavaScript.js
+    - 239ea3b9-4cb0-49c1-bc81-4d24e2120ae4: /Applications/Lens Studio.app/Contents/JsPlugins/PresetsRegistry/Assets/Script/Resources/Untitled JavaScript.js
+    - 2796e2b2-a370-434a-b4af-86beff08a250: /Applications/Lens Studio.app/Contents/JsPlugins/PresetsRegistry/Assets/Meshes/Resources/Cone.mesh
+    - 2bd3cbd3-a3fb-4b00-88c4-0ad0f09e17fb: /Applications/Lens Studio.app/Contents/JsPlugins/PresetsRegistry/Assets/Script/Resources/Untitled JavaScript.js
+    - 2c0c6d93-0a85-4506-a96a-e6c4277f3460: /Users/fatihahaider/Downloads/_.jpeg
+    - 31356107-5280-4b35-90b7-b778bf3c7e17: /Applications/Lens Studio.app/Contents/JsPlugins/PresetsRegistry/Assets/Script/Resources/Untitled JavaScript.js
+    - 35051a6b-8696-4859-84ee-a0988af60d88: /Applications/Lens Studio.app/Contents/JsPlugins/PresetsRegistry/Assets/Script/Resources/Untitled JavaScript.js
+    - 351de9c6-e4ff-4ebf-9599-b1d53b4d43c6: /Users/fatihahaider/Downloads/cirlce.png
+    - 37829735-2dd4-4d26-a5fc-1a9251fb700c: /Applications/Lens Studio.app/Contents/JsPlugins/HelperScriptsRegistry/Assets/Scripts/Resources/Behavior.lsc
+    - 37d07643-839e-4c52-aa0b-0658960b5403: /Applications/Lens Studio.app/Contents/JsPlugins/PresetsRegistry/Assets/WorldMeshMaterial/Resources/world_mesh.ss_graph
+    - 3b699d21-331b-4ed5-a8d3-047466e81a0c: /Applications/Lens Studio.app/Contents/JsPlugins/HelperScriptsRegistry/Assets/Scripts/Resources/Behavior.lsc
+    - 3e29b454-3792-473e-8104-643ed83b09a2: /Applications/Lens Studio.app/Contents/JsPlugins/HelperScriptsRegistry/Assets/Scripts/Resources/Behavior.lsc
+    - 46933f6b-efb0-428a-b79f-985b9f401dbf: /Applications/Lens Studio.app/Contents/JsPlugins/PresetsRegistry/Assets/Text3DMaterial/Resources/text_3d.ss_graph
+    - 52c23c1b-1d23-4db2-b180-48edfbf490ca: /Users/fatihahaider/Library/Preferences/Snap/Lens Studio/LibraryComponents/UI Panel.lsc
+    - 54899c3b-65a6-4fda-9f8e-060c0b99200a: /Users/fatihahaider/Downloads/graysquare.png
+    - 5693df7d-54a5-4042-9c57-dbcd504353d5: /Applications/Lens Studio.app/Contents/JsPlugins/PresetsRegistry/Assets/Meshes/Resources/Pyramid.mesh
+    - 620b019f-c19c-4350-923e-fbb844925edf: /Users/fatihahaider/Downloads/spicy_sale/Spicy Sale.ttf
+    - 62832316-bec2-47de-87cf-f20329c78207: /Applications/Lens Studio.app/Contents/JsPlugins/PresetsRegistry/Assets/PBRMaterial/Resources/pbr.ss_graph
+    - 643f7ebb-dbf5-497d-a71f-009994295a99: /Users/fatihahaider/Downloads/concrete_tile_facade_4k.blend/textures/concrete_tile_facade_disp_4k.png
+    - 64e12239-e49d-4ab7-9239-2b8f21dd8f26: /Applications/Lens Studio.app/Contents/JsPlugins/PresetsRegistry/Assets/Resources/Base.png
+    - 65516e3c-a7d3-4f17-9bf6-61d29d12eb9a: /Applications/Lens Studio.app/Contents/JsPlugins/PresetsRegistry/Assets/Meshes/Resources/Plane.mesh
+    - 65c9bc1e-c45d-4dc8-9fea-453470072a9c: /Users/fatihahaider/Library/Preferences/Snap/Lens Studio/LibraryComponents/Slider.lsc
+    - 789c8449-22a9-41d0-8602-030c630e4ccb: /Applications/Lens Studio.app/Contents/JsPlugins/HelperScriptsRegistry/Assets/Scripts/Resources/Behavior.lsc
+    - 801792be-f6ac-4a21-84a6-a18366fa972a: /Users/fatihahaider/Library/Preferences/Snap/Lens Studio/LibraryComponents/SpectaclesInteractionKitExamples.lspkg
+    - 900d3716-0f4a-4cdf-9915-56f03ae8f51b: /Applications/Lens Studio.app/Contents/Plugins/Es_ShaderGraph_Model.bundle/InstantiationResources/Base.png
+    - 909d30ca-054e-40c0-a058-be88b4ed5554: /Applications/Lens Studio.app/Contents/JsPlugins/PresetsRegistry/Assets/Script/Resources/Untitled JavaScript.js
+    - 98170756-525f-48db-b139-3f62e7ad3e48: /Users/fatihahaider/Downloads/graysquare/graytriangle.png
+    - a0a1441d-e7cb-47e3-b385-c3db3787c24d: /Applications/Lens Studio.app/Contents/JsPlugins/PresetsRegistry/Assets/ColorCorrectionMaterial/Resources/Empty.png
+    - a486df4c-f70d-46f9-82a9-e38cb540f5f6: /private/var/folders/n8/1xcgt9vn2wvfmwyqwg75hp080000gn/T/LensStudio_WdUGkD/World Object Controller.lspkg
+    - a4d954af-bdfc-4b30-a25f-793073ede16a: /Users/fatihahaider/Downloads/Trashcan.glb
+    - aa131896-a680-423e-ab3e-e4528a0f27a3: /Users/fatihahaider/Library/Preferences/Snap/Lens Studio/LibraryComponents/UI Toggle.lsc
+    - aab5eec4-f7bb-418e-be7c-661a79440f1a: /Users/fatihahaider/Downloads/Terrazzo010_1K-PNG/Terrazzo010_1K-PNG_Color.png
+    - b5141354-0edc-4c8d-a08e-ff59e610c86e: /Applications/Lens Studio.app/Contents/JsPlugins/PresetsRegistry/Assets/Meshes/Resources/Tube.mesh
+    - b59d0142-27cd-4f3b-803e-266748f04eb3: /Applications/Lens Studio.app/Contents/JsPlugins/PresetsRegistry/Assets/Meshes/Resources/Disc.mesh
+    - b8fa186e-acd2-4371-891d-a677d999f111: /Users/fatihahaider/Library/Preferences/Snap/Lens Studio/LibraryComponents/LSTween.lspkg
+    - ba77c7b7-2710-41c9-9594-b833ce6c7847: /Users/fatihahaider/Downloads/Untitled design (4).png
+    - bad60ed1-6243-476c-9d3e-a38d65c6358c: /Applications/Lens Studio.app/Contents/JsPlugins/PresetsRegistry/Assets/Script/Resources/Untitled JavaScript.js
+    - bc180d6b-c8f0-4b7a-a8b5-7340b13f3350: /Users/fatihahaider/Library/Preferences/Snap/Lens Studio/LibraryComponents/UI Button.lsc
+    - bc2f9c01-4e2e-4a2c-84d3-4b908e2267b0: /Applications/Lens Studio.app/Contents/JsPlugins/PresetsRegistry/Assets/Resources/flat.ss_graph
+    - c556e321-e677-4bef-b0f9-3a350f25e6e8: /Users/fatihahaider/Downloads/Untitled_Artwork.png
+    - c92a0e0a-38e3-42b9-8c2b-f87454721cbc: /Applications/Lens Studio.app/Contents/JsPlugins/PresetsRegistry/Assets/Meshes/Resources/Capsule.mesh
+    - cb22e512-3949-4906-9c2e-678928c29bd2: /Applications/Lens Studio.app/Contents/JsPlugins/PresetsRegistry/Assets/Script/Resources/Untitled JavaScript.js
+    - cf8d9a29-003d-4f73-b330-4bb63d64830a: /Applications/Lens Studio.app/Contents/JsPlugins/PresetsRegistry/Assets/Resources/MaterialParams.png
+    - d156f3f9-cf29-489f-87cd-43f76a4b4562: /Applications/Lens Studio.app/Contents/JsPlugins/PresetsRegistry/Assets/Resources/Normal.png
+    - d60c2e2e-3a5a-420a-9dcb-55be1517fc02: /Applications/Lens Studio.app/Contents/JsPlugins/PresetsRegistry/Assets/UnlitMaterial/Resources/unlit.ss_graph
+    - d635476a-371e-4841-b8a2-2274cf0f38d9: /Applications/Lens Studio.app/Contents/JsPlugins/HelperScriptsRegistry/Assets/Scripts/Resources/Behavior.lsc
+    - d6ff8903-02f4-4b50-8005-74fca6178924: /Applications/Lens Studio.app/Contents/JsPlugins/PresetsRegistry/Assets/Script/Resources/Untitled JavaScript.js
+    - db778f10-c33b-4d2c-9fdf-dfbb83846845: /Users/fatihahaider/Downloads/Baliw.ttf
+    - e0007183-dc1f-406a-8f4b-7a68e707841e: /Users/fatihahaider/Downloads/triangle.png
+    - e280084e-1465-42b0-b643-5c0365d47881: /Applications/Lens Studio.app/Contents/JsPlugins/PresetsRegistry/Assets/Script/Resources/Untitled JavaScript.js
+    - e9965a39-24ad-4d2e-b268-1066293f516e: /Applications/Lens Studio.app/Contents/Plugins/Es_ShaderGraph_Model.bundle/InstantiationResources/image_unlit.ss_graph
+    - ea7151db-3c89-42e6-84f9-76944025a623: /Users/fatihahaider/Library/Preferences/Snap/Lens Studio/LibraryComponents/Manipulate Screen Transform.lsc
+    - eb3ff334-8386-4ce4-93a2-7c9773dffe5e: /Applications/Lens Studio.app/Contents/JsPlugins/PresetsRegistry/Assets/Meshes/Resources/Cylinder.mesh
+    - f52daaba-f2d7-41d6-820f-57bb8ffdbad3: /Users/fatihahaider/Library/Preferences/Snap/Lens Studio/LibraryComponents/SpectaclesSyncKit.lspkg
+    - f7c6131e-5550-410e-9af2-3bf0d0f5414a: /Applications/Lens Studio.app/Contents/JsPlugins/PresetsRegistry/Assets/ColorCorrectionMaterial/Resources/color_correction.ss_graph
+    - fe230b2d-20fa-40b9-9479-c45f9112a312: /Applications/Lens Studio.app/Contents/JsPlugins/PresetsRegistry/Assets/Meshes/Resources/Sphere.mesh
+  options: 4

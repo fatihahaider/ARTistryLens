@@ -1,0 +1,34 @@
+- !<NativePackageDescriptor/71975bf7-ec57-4cce-89a0-f1ea13714acb>
+  PackagePath: ""
+  StudioVersion:
+    major: 5
+    minor: 12
+    patch: 0
+    build: 25072203
+    type: Unset
+    buildFlavor: ""
+    timestamp: 0
+    commit: ""
+  Description: ""
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  UpdateCheckpoint: 68
+  ExportUid: b369f56a-867a-43e7-baf8-130bdb1fc35d
+  ComponentUid: 65393353-1353-4893-aabb-4018edab3bd3
+  CurrentVisibility: Editable
+  MaxVisibility: Editable
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  Instantiable: !<reference> 00000000-0000-0000-0000-000000000000
+  AssetLibraryDependencyStructure: !<AssetLibraryDependencyStructure>
+    Name: Instantiation
+    AssetId: qmnZ0QWiYb2TtOtCUqqQ4
+    Hash: 4dfae8822a2587421828926663b1acd9
+    Version:
+      major: 1
+      minor: 0
+      patch: 0
+      build: 0

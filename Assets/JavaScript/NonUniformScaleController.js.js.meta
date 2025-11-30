@@ -1,0 +1,45 @@
+- !<AssetImportMetadata/cb22e512-3949-4906-9c2e-678928c29bd2>
+  ImportedAssetIds:
+    JavaScriptAsset: !<reference> d3ba3d9b-2059-43ce-b035-44dbc4c760ff
+  ImporterName: JavaScriptAssetImporter
+  PrimaryAsset: !<reference> d3ba3d9b-2059-43ce-b035-44dbc4c760ff
+  PackageType: NotAPackage
+  PackagePolicy: CannotBeUnpacked
+  ExtraData:
+    {}
+  AssetDataMap:
+    JavaScriptAsset: !<own> d8550498-a142-463c-8386-411945c7e8f3
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<ScriptAssetData/d8550498-a142-463c-8386-411945c7e8f3>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  ComponentUid: 18d3d156-81c8-4cf7-bb20-a9ed1998e0a5
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  CurrentVisibility: Editable
+  MaxVisibility: Editable
+  ScriptInputsHidden:
+    sliderX: false
+    sliderY: false
+    sliderZ: false
+    targetPanel: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  DefaultScriptInputs:
+    - targetPanel: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      sliderX: !<reference.ScriptComponent> 00000000-0000-0000-0000-000000000000
+      sliderY: !<reference.ScriptComponent> 00000000-0000-0000-0000-000000000000
+      sliderZ: !<reference.ScriptComponent> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}

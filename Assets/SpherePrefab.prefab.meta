@@ -1,0 +1,63 @@
+- !<AssetImportMetadata/d853445f-c3ed-4e67-9385-ac5f27feb583>
+  ImportedAssetIds:
+    ObjectPrefab: !<reference> d064a687-a4a2-4288-9dfb-00fdbff4c5c3
+  ImporterName: ObjectPrefabImporter
+  PrimaryAsset: !<reference> d064a687-a4a2-4288-9dfb-00fdbff4c5c3
+  PackageType: NotAPackage
+  PackagePolicy: CannotBeUnpacked
+  ExtraData:
+    {}
+  AssetDataMap:
+    ObjectPrefab: !<own> ab226db9-8e65-4ff6-a33e-1e57418e09ae
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<ObjectPrefab/3e007f70-10c2-42de-aecc-3a919f37cff4>
+  PackagePath: ""
+  objects:
+    - !<own> fcbe1021-5f4a-4c86-b6d2-b5efcf47a6ed
+  LazyLoading: false
+  RetainAssets: true
+- !<ObjectPrefabAssetData/ab226db9-8e65-4ff6-a33e-1e57418e09ae>
+  SourceRemaps:
+    - 641d627d-1c95-4377-831e-d7b52d56a60c: c98033fb-0e59-4438-bbee-63ee7eaa8db3
+    - d064a687-a4a2-4288-9dfb-00fdbff4c5c3: 3e007f70-10c2-42de-aecc-3a919f37cff4
+    - d3904bc7-ed53-4433-b29a-c5c9f93d029a: fcbe1021-5f4a-4c86-b6d2-b5efcf47a6ed
+  SourceState: !<own> 3e007f70-10c2-42de-aecc-3a919f37cff4
+- !<RenderMeshVisual/c98033fb-0e59-4438-bbee-63ee7eaa8db3>
+  PrefabRemaps:
+    []
+  Name: Render Mesh Visual
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 8c2cc038-32ed-4fe2-bc9d-796f78db87d5
+  Mesh: !<reference> 8bf77adf-6549-4a67-9410-e10a601ff0e2
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/fcbe1021-5f4a-4c86-b6d2-b5efcf47a6ed>
+  PrefabRemaps:
+    []
+  Name: SpherePrefab
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 10.000000, y: 10.000000, z: 10.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> c98033fb-0e59-4438-bbee-63ee7eaa8db3
